@@ -1,0 +1,201 @@
+{
+  "categories": {
+    "data_readiness": {
+      "weight": 0.20,
+      "label": "Data Readiness",
+      "description": "Quality and accessibility of data infrastructure for AI workloads",
+      "criteria": [
+        {
+          "id": "data_warehouse",
+          "label": "Enterprise Data Warehouse",
+          "description": "Centralized data warehouse (BigQuery, Snowflake, Redshift)",
+          "scores": { "low": 15, "medium": 55, "high": 90 }
+        },
+        {
+          "id": "data_governance",
+          "label": "Data Governance Framework",
+          "description": "Data cataloging, lineage tracking, and quality monitoring",
+          "scores": { "low": 10, "medium": 50, "high": 85 }
+        },
+        {
+          "id": "data_pipelines",
+          "label": "Data Pipeline Maturity",
+          "description": "Automated ETL/ELT pipelines with monitoring and alerting",
+          "scores": { "low": 20, "medium": 55, "high": 90 }
+        },
+        {
+          "id": "data_labeling",
+          "label": "Data Labeling & Annotation",
+          "description": "Structured processes for labeling training data",
+          "scores": { "low": 10, "medium": 45, "high": 80 }
+        }
+      ]
+    },
+    "engineering_capability": {
+      "weight": 0.20,
+      "label": "Engineering Capability",
+      "description": "Technical team readiness to build and maintain AI systems",
+      "criteria": [
+        {
+          "id": "ml_engineers",
+          "label": "ML Engineering Team",
+          "description": "Dedicated ML/AI engineering team with production experience",
+          "scores": { "low": 15, "medium": 50, "high": 90 }
+        },
+        {
+          "id": "mlops_practices",
+          "label": "MLOps Practices",
+          "description": "CI/CD for models, experiment tracking, model registry",
+          "scores": { "low": 10, "medium": 45, "high": 85 }
+        },
+        {
+          "id": "cloud_expertise",
+          "label": "Cloud Platform Expertise",
+          "description": "Proficiency with cloud AI/ML services and infrastructure",
+          "scores": { "low": 20, "medium": 55, "high": 90 }
+        },
+        {
+          "id": "api_architecture",
+          "label": "API & Microservices Architecture",
+          "description": "Modern API-first architecture enabling AI integration",
+          "scores": { "low": 15, "medium": 50, "high": 85 }
+        }
+      ]
+    },
+    "governance": {
+      "weight": 0.18,
+      "label": "Governance & Compliance",
+      "description": "Regulatory readiness and AI governance frameworks",
+      "criteria": [
+        {
+          "id": "ai_ethics",
+          "label": "AI Ethics Framework",
+          "description": "Documented responsible AI policies and review boards",
+          "scores": { "low": 10, "medium": 45, "high": 85 }
+        },
+        {
+          "id": "model_risk",
+          "label": "Model Risk Management",
+          "description": "SR 11-7 compliance, model validation, and documentation",
+          "scores": { "low": 15, "medium": 50, "high": 90 }
+        },
+        {
+          "id": "regulatory_reporting",
+          "label": "Regulatory Reporting",
+          "description": "Automated compliance reporting and audit trails",
+          "scores": { "low": 20, "medium": 55, "high": 85 }
+        },
+        {
+          "id": "explainability",
+          "label": "Model Explainability",
+          "description": "Interpretable AI requirements for regulatory scrutiny",
+          "scores": { "low": 10, "medium": 45, "high": 80 }
+        }
+      ]
+    },
+    "model_ops": {
+      "weight": 0.15,
+      "label": "Model Operations",
+      "description": "Ability to deploy, monitor, and maintain AI models in production",
+      "criteria": [
+        {
+          "id": "model_serving",
+          "label": "Model Serving Infrastructure",
+          "description": "Scalable model endpoints with auto-scaling and versioning",
+          "scores": { "low": 15, "medium": 50, "high": 90 }
+        },
+        {
+          "id": "monitoring",
+          "label": "Model Monitoring",
+          "description": "Drift detection, performance tracking, and alerting",
+          "scores": { "low": 10, "medium": 45, "high": 85 }
+        },
+        {
+          "id": "retraining",
+          "label": "Automated Retraining",
+          "description": "Scheduled or triggered model retraining pipelines",
+          "scores": { "low": 10, "medium": 40, "high": 80 }
+        },
+        {
+          "id": "ab_testing",
+          "label": "A/B Testing & Evaluation",
+          "description": "Framework for evaluating model performance in production",
+          "scores": { "low": 15, "medium": 50, "high": 85 }
+        }
+      ]
+    },
+    "security": {
+      "weight": 0.15,
+      "label": "Security Posture",
+      "description": "Security controls for AI workloads and data protection",
+      "criteria": [
+        {
+          "id": "data_encryption",
+          "label": "Data Encryption",
+          "description": "Encryption at rest and in transit for all AI data",
+          "scores": { "low": 30, "medium": 65, "high": 95 }
+        },
+        {
+          "id": "access_control",
+          "label": "Access Control",
+          "description": "Role-based access and least-privilege for AI systems",
+          "scores": { "low": 25, "medium": 60, "high": 90 }
+        },
+        {
+          "id": "pii_protection",
+          "label": "PII Protection",
+          "description": "Data masking, tokenization, and anonymization",
+          "scores": { "low": 15, "medium": 50, "high": 85 }
+        },
+        {
+          "id": "threat_modeling",
+          "label": "AI Threat Modeling",
+          "description": "Adversarial attack prevention and prompt injection defense",
+          "scores": { "low": 10, "medium": 40, "high": 80 }
+        }
+      ]
+    },
+    "infrastructure": {
+      "weight": 0.12,
+      "label": "Infrastructure Readiness",
+      "description": "Underlying infrastructure capability for AI workloads",
+      "criteria": [
+        {
+          "id": "compute",
+          "label": "AI Compute Resources",
+          "description": "GPU/TPU availability and orchestration capability",
+          "scores": { "low": 10, "medium": 45, "high": 90 }
+        },
+        {
+          "id": "networking",
+          "label": "Network Architecture",
+          "description": "Low-latency networking and VPC configurations for AI",
+          "scores": { "low": 20, "medium": 55, "high": 85 }
+        },
+        {
+          "id": "containerization",
+          "label": "Container Orchestration",
+          "description": "Kubernetes or serverless container infrastructure",
+          "scores": { "low": 15, "medium": 50, "high": 90 }
+        },
+        {
+          "id": "observability",
+          "label": "Observability Stack",
+          "description": "Logging, tracing, and metrics for AI workloads",
+          "scores": { "low": 15, "medium": 50, "high": 85 }
+        }
+      ]
+    }
+  },
+  "institutionModifiers": {
+    "tier1_bank": { "label": "Tier 1 Bank", "governanceBonus": 10, "engineeringBonus": 8, "infrastructureBonus": 10, "riskPenalty": 5 },
+    "tier2_bank": { "label": "Tier 2 Bank", "governanceBonus": 5, "engineeringBonus": 3, "infrastructureBonus": 5, "riskPenalty": 8 },
+    "digital_bank": { "label": "Digital Bank", "governanceBonus": 0, "engineeringBonus": 12, "infrastructureBonus": 15, "riskPenalty": 3 },
+    "credit_union": { "label": "Credit Union", "governanceBonus": 2, "engineeringBonus": -5, "infrastructureBonus": -3, "riskPenalty": 10 }
+  },
+  "infrastructureModifiers": {
+    "legacy": { "label": "Legacy", "penalty": -12, "migrationCostMultiplier": 1.8 },
+    "hybrid": { "label": "Hybrid", "penalty": -4, "migrationCostMultiplier": 1.2 },
+    "cloud_native": { "label": "Cloud Native", "penalty": 0, "migrationCostMultiplier": 1.0 }
+  }
+}

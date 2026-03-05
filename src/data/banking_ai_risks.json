@@ -1,0 +1,184 @@
+{
+  "risks": [
+    {
+      "id": "model_explainability",
+      "label": "Model Explainability Gap",
+      "category": "governance",
+      "description": "Regulators require explainable AI decisions for lending, underwriting, and compliance. Black-box models face rejection during model validation.",
+      "severity": 0.92,
+      "probability": { "low": 0.85, "medium": 0.60, "high": 0.30 },
+      "applicableStages": ["decision_ai", "customer_ai"],
+      "mitigations": [
+        "Implement SHAP/LIME explanation layers",
+        "Use interpretable models for regulated decisions",
+        "Build explanation audit trail",
+        "Establish model validation review board"
+      ]
+    },
+    {
+      "id": "data_residency",
+      "label": "Data Residency & Sovereignty",
+      "category": "security",
+      "description": "Financial data must comply with regional data residency requirements. Cross-border AI processing can violate GDPR, CCPA, and banking regulations.",
+      "severity": 0.88,
+      "probability": { "low": 0.70, "medium": 0.50, "high": 0.25 },
+      "applicableStages": ["internal_ai", "decision_ai", "customer_ai"],
+      "mitigations": [
+        "Deploy models in same region as data",
+        "Use sovereign cloud configurations",
+        "Implement data localization policies",
+        "Conduct cross-border data flow assessments"
+      ]
+    },
+    {
+      "id": "regulatory_approval",
+      "label": "Regulatory Approval Delays",
+      "category": "governance",
+      "description": "AI deployments in banking require regulatory approval cycles that can extend timelines by 6-18 months. OCC, Fed, and CFPB oversight applies.",
+      "severity": 0.85,
+      "probability": { "low": 0.90, "medium": 0.70, "high": 0.45 },
+      "applicableStages": ["decision_ai", "customer_ai"],
+      "mitigations": [
+        "Engage regulators early in development",
+        "Build comprehensive model documentation (SR 11-7)",
+        "Establish AI governance committee",
+        "Pilot with non-regulated use cases first"
+      ]
+    },
+    {
+      "id": "pii_exposure",
+      "label": "PII Exposure Risk",
+      "category": "security",
+      "description": "LLMs can memorize and leak personally identifiable information. Financial data includes SSNs, account numbers, and transaction histories.",
+      "severity": 0.95,
+      "probability": { "low": 0.75, "medium": 0.45, "high": 0.20 },
+      "applicableStages": ["internal_ai", "decision_ai", "customer_ai"],
+      "mitigations": [
+        "Implement PII detection and masking pipelines",
+        "Use synthetic data for model training",
+        "Deploy output guardrails and filters",
+        "Conduct regular red-team testing"
+      ]
+    },
+    {
+      "id": "legacy_systems",
+      "label": "Legacy Core Banking Integration",
+      "category": "infrastructure",
+      "description": "Many banks run COBOL-based core systems. AI integration requires middleware layers that add latency and complexity.",
+      "severity": 0.78,
+      "probability": { "low": 0.90, "medium": 0.65, "high": 0.30 },
+      "applicableStages": ["internal_ai", "decision_ai"],
+      "mitigations": [
+        "Build API abstraction layers over core systems",
+        "Implement event-driven architecture for async processing",
+        "Plan phased core modernization",
+        "Use change data capture for real-time data sync"
+      ]
+    },
+    {
+      "id": "vendor_lock_in",
+      "label": "AI Vendor Lock-in",
+      "category": "infrastructure",
+      "description": "Deep integration with a single cloud AI provider creates switching costs and dependency risks.",
+      "severity": 0.65,
+      "probability": { "low": 0.80, "medium": 0.55, "high": 0.35 },
+      "applicableStages": ["internal_ai", "decision_ai", "customer_ai"],
+      "mitigations": [
+        "Use model-agnostic serving frameworks",
+        "Implement multi-cloud AI strategy",
+        "Abstract AI APIs behind internal interfaces",
+        "Evaluate open-source model alternatives"
+      ]
+    },
+    {
+      "id": "model_drift",
+      "label": "Model Drift & Degradation",
+      "category": "model_ops",
+      "description": "Financial models degrade as market conditions change. Without drift detection, AI decisions become unreliable over time.",
+      "severity": 0.82,
+      "probability": { "low": 0.85, "medium": 0.55, "high": 0.30 },
+      "applicableStages": ["decision_ai", "customer_ai"],
+      "mitigations": [
+        "Implement continuous model monitoring",
+        "Set up automated drift detection alerts",
+        "Build automated retraining pipelines",
+        "Establish model performance SLAs"
+      ]
+    },
+    {
+      "id": "talent_gap",
+      "label": "AI Talent Shortage",
+      "category": "engineering",
+      "description": "Specialized ML engineers and AI architects are scarce and expensive. Banks compete with tech companies for talent.",
+      "severity": 0.72,
+      "probability": { "low": 0.90, "medium": 0.65, "high": 0.35 },
+      "applicableStages": ["internal_ai", "decision_ai", "customer_ai"],
+      "mitigations": [
+        "Invest in upskilling existing engineering teams",
+        "Partner with AI consulting firms for initial builds",
+        "Use managed AI services to reduce custom engineering",
+        "Build internal AI centers of excellence"
+      ]
+    },
+    {
+      "id": "bias_fairness",
+      "label": "Algorithmic Bias & Fairness",
+      "category": "governance",
+      "description": "AI models in lending and underwriting can perpetuate or amplify historical biases, leading to fair lending violations.",
+      "severity": 0.90,
+      "probability": { "low": 0.80, "medium": 0.55, "high": 0.25 },
+      "applicableStages": ["decision_ai", "customer_ai"],
+      "mitigations": [
+        "Implement bias testing across protected classes",
+        "Use fairness-aware training techniques",
+        "Conduct disparate impact analysis",
+        "Establish independent fairness review board"
+      ]
+    },
+    {
+      "id": "cost_overrun",
+      "label": "AI Infrastructure Cost Overruns",
+      "category": "infrastructure",
+      "description": "GPU costs, API usage, and data processing expenses can exceed initial estimates by 3-5x without proper cost governance.",
+      "severity": 0.68,
+      "probability": { "low": 0.75, "medium": 0.50, "high": 0.30 },
+      "applicableStages": ["internal_ai", "decision_ai", "customer_ai"],
+      "mitigations": [
+        "Implement cloud cost monitoring and alerts",
+        "Use reserved instances and committed use discounts",
+        "Optimize inference with model distillation",
+        "Set per-project budget guardrails"
+      ]
+    },
+    {
+      "id": "third_party_risk",
+      "label": "Third-Party AI Model Risk",
+      "category": "security",
+      "description": "Reliance on third-party LLM APIs introduces data privacy risks, availability dependencies, and regulatory concerns.",
+      "severity": 0.75,
+      "probability": { "low": 0.85, "medium": 0.60, "high": 0.35 },
+      "applicableStages": ["internal_ai", "decision_ai", "customer_ai"],
+      "mitigations": [
+        "Conduct vendor due diligence and risk assessments",
+        "Negotiate data processing agreements",
+        "Build fallback to self-hosted models",
+        "Monitor vendor SLAs and compliance status"
+      ]
+    },
+    {
+      "id": "change_management",
+      "label": "Organizational Change Resistance",
+      "category": "governance",
+      "description": "Banks have conservative cultures. AI adoption requires significant change management across risk, compliance, and business teams.",
+      "severity": 0.70,
+      "probability": { "low": 0.85, "medium": 0.60, "high": 0.30 },
+      "applicableStages": ["internal_ai", "decision_ai"],
+      "mitigations": [
+        "Secure executive sponsorship from C-suite",
+        "Run AI literacy programs across the organization",
+        "Start with high-visibility quick wins",
+        "Build cross-functional AI steering committee"
+      ]
+    }
+  ]
+}

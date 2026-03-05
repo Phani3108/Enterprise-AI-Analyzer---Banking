@@ -1,0 +1,104 @@
+{
+  "platforms": {
+    "vertex_ai": {
+      "name": "Google Vertex AI",
+      "baseScore": 88,
+      "dataGravityScores": { "bigquery": 98, "snowflake": 65, "redshift": 50, "azure_synapse": 40, "on_premise": 55 },
+      "securityScores": { "standard": 82, "high": 90, "regulated": 88 },
+      "useCaseScores": { "customer_support": 90, "fraud_detection": 92, "document_processing": 85, "knowledge_search": 93, "underwriting": 87, "financial_advisor": 89 },
+      "deploymentScores": { "serverless": 95, "managed_kubernetes": 88, "dedicated_gpu": 82 },
+      "ecosystemBase": 87,
+      "strengths": ["BigQuery native integration", "Gemini model family", "Strong RAG architecture", "Cloud Run serverless scaling", "Vertex AI Search"],
+      "weaknesses": ["Smaller enterprise footprint than Azure", "Fewer on-premise hybrid options"],
+      "costMultiplier": 0.92,
+      "latencyBase": 180,
+      "services": {
+        "gateway": "Cloud Load Balancer",
+        "compute": "Cloud Run",
+        "ai": "Vertex AI Endpoint",
+        "search": "Vertex AI Search",
+        "data": "BigQuery",
+        "monitoring": "Cloud Monitoring"
+      }
+    },
+    "azure_openai": {
+      "name": "Azure OpenAI",
+      "baseScore": 85,
+      "dataGravityScores": { "bigquery": 45, "snowflake": 72, "redshift": 48, "azure_synapse": 96, "on_premise": 75 },
+      "securityScores": { "standard": 80, "high": 92, "regulated": 95 },
+      "useCaseScores": { "customer_support": 88, "fraud_detection": 84, "document_processing": 90, "knowledge_search": 87, "underwriting": 86, "financial_advisor": 85 },
+      "deploymentScores": { "serverless": 80, "managed_kubernetes": 92, "dedicated_gpu": 88 },
+      "ecosystemBase": 90,
+      "strengths": ["Enterprise AD integration", "Strong compliance certifications", "Hybrid cloud support", "GPT-4o access", "Azure AI Search"],
+      "weaknesses": ["Higher cost at scale", "Complex pricing model", "Vendor lock-in with Microsoft stack"],
+      "costMultiplier": 1.08,
+      "latencyBase": 220,
+      "services": {
+        "gateway": "Azure API Management",
+        "compute": "Azure Kubernetes Service",
+        "ai": "Azure OpenAI Service",
+        "search": "Azure AI Search",
+        "data": "Azure Synapse",
+        "monitoring": "Azure Monitor"
+      }
+    },
+    "bedrock": {
+      "name": "AWS Bedrock",
+      "baseScore": 82,
+      "dataGravityScores": { "bigquery": 42, "snowflake": 70, "redshift": 96, "azure_synapse": 38, "on_premise": 68 },
+      "securityScores": { "standard": 82, "high": 88, "regulated": 90 },
+      "useCaseScores": { "customer_support": 83, "fraud_detection": 86, "document_processing": 82, "knowledge_search": 84, "underwriting": 80, "financial_advisor": 81 },
+      "deploymentScores": { "serverless": 88, "managed_kubernetes": 85, "dedicated_gpu": 90 },
+      "ecosystemBase": 88,
+      "strengths": ["Multi-model access (Claude, Llama, Titan)", "AWS ecosystem depth", "SageMaker integration", "Strong GPU fleet", "Kendra search"],
+      "weaknesses": ["Newer AI offering", "Less opinionated architecture", "Complex IAM for AI workloads"],
+      "costMultiplier": 1.0,
+      "latencyBase": 240,
+      "services": {
+        "gateway": "API Gateway",
+        "compute": "AWS Lambda / ECS",
+        "ai": "Amazon Bedrock",
+        "search": "Amazon Kendra",
+        "data": "Amazon Redshift",
+        "monitoring": "CloudWatch"
+      }
+    },
+    "openai_direct": {
+      "name": "OpenAI Direct",
+      "baseScore": 78,
+      "dataGravityScores": { "bigquery": 50, "snowflake": 55, "redshift": 50, "azure_synapse": 50, "on_premise": 35 },
+      "securityScores": { "standard": 75, "high": 65, "regulated": 45 },
+      "useCaseScores": { "customer_support": 92, "fraud_detection": 72, "document_processing": 88, "knowledge_search": 90, "underwriting": 68, "financial_advisor": 82 },
+      "deploymentScores": { "serverless": 90, "managed_kubernetes": 60, "dedicated_gpu": 40 },
+      "ecosystemBase": 75,
+      "strengths": ["Fastest model iteration", "Best developer experience", "GPT-4o and o1 access", "Strong function calling"],
+      "weaknesses": ["No cloud infrastructure", "Limited enterprise compliance", "Data residency concerns", "No native search/vector DB"],
+      "costMultiplier": 1.15,
+      "latencyBase": 200,
+      "services": {
+        "gateway": "Custom API Gateway",
+        "compute": "Self-managed (any cloud)",
+        "ai": "OpenAI API",
+        "search": "Pinecone / Weaviate",
+        "data": "Self-managed",
+        "monitoring": "Custom observability"
+      }
+    }
+  },
+  "useCaseLabels": {
+    "customer_support": "Customer Support AI",
+    "fraud_detection": "Fraud Detection AI",
+    "document_processing": "Document Processing",
+    "knowledge_search": "Knowledge Search",
+    "underwriting": "Underwriting AI",
+    "financial_advisor": "Financial Advisor AI"
+  },
+  "costBaselines": {
+    "customer_support": { "baseMonthly": 3200, "perRequestCost": 0.0035 },
+    "fraud_detection": { "baseMonthly": 5800, "perRequestCost": 0.004 },
+    "document_processing": { "baseMonthly": 2800, "perRequestCost": 0.008 },
+    "knowledge_search": { "baseMonthly": 2200, "perRequestCost": 0.003 },
+    "underwriting": { "baseMonthly": 4500, "perRequestCost": 0.006 },
+    "financial_advisor": { "baseMonthly": 3800, "perRequestCost": 0.005 }
+  }
+}

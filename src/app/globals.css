@@ -1,0 +1,87 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #F5F7FF 0%, #FFFFFF 50%, #F0F0FF 100%);
+  min-height: 100vh;
+}
+
+:root {
+  --indigo-50: #E8EAF6;
+  --indigo-100: #C5CAE9;
+  --indigo-200: #9FA8DA;
+  --indigo-400: #5C6BC0;
+  --indigo-600: #3949AB;
+  --indigo-800: #283593;
+  --indigo-900: #1A237E;
+
+  --blue-50: #E3F2FD;
+  --blue-400: #42A5F5;
+  --blue-600: #2962FF;
+
+  --cyan-400: #00E5FF;
+  --violet-400: #7C4DFF;
+  --violet-600: #651FFF;
+
+  --slate-50: #F8FAFC;
+  --slate-100: #F1F5F9;
+  --slate-200: #E2E8F0;
+  --slate-400: #94A3B8;
+  --slate-600: #475569;
+  --slate-800: #1E293B;
+  --slate-900: #0F172A;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes scoreReveal {
+  from {
+    stroke-dashoffset: 283;
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+.mesh-gradient {
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(41,98,255,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(124,77,255,0.06) 0%, transparent 50%),
+    radial-gradient(ellipse at 60% 80%, rgba(0,229,255,0.05) 0%, transparent 50%),
+    linear-gradient(135deg, #F5F7FF 0%, #FFFFFF 100%);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #1A237E, #2962FF, #7C4DFF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

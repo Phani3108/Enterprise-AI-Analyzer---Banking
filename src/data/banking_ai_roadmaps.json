@@ -1,0 +1,201 @@
+{
+  "phases": [
+    {
+      "id": "internal_ai",
+      "phase": 1,
+      "label": "Internal AI",
+      "subtitle": "Foundation & Internal Productivity",
+      "description": "Deploy AI for internal teams to build organizational confidence and establish governance patterns.",
+      "durationMonths": { "min": 3, "max": 6 },
+      "maturityThreshold": 30,
+      "capabilities": [
+        {
+          "id": "developer_copilots",
+          "label": "Developer Copilots",
+          "description": "AI-assisted code generation and review for engineering teams",
+          "effort": "low",
+          "impact": "medium",
+          "prerequisites": ["Cloud IDE access", "Code repository integration"]
+        },
+        {
+          "id": "risk_analysis",
+          "label": "Risk Analysis Assistants",
+          "description": "AI-powered risk report generation and anomaly detection",
+          "effort": "medium",
+          "impact": "high",
+          "prerequisites": ["Risk data warehouse access", "Model risk framework"]
+        },
+        {
+          "id": "compliance_summarization",
+          "label": "Compliance Summarization",
+          "description": "Automated regulatory document summarization and change tracking",
+          "effort": "low",
+          "impact": "high",
+          "prerequisites": ["Document management system", "Regulatory feed access"]
+        },
+        {
+          "id": "knowledge_search",
+          "label": "Internal Knowledge Search",
+          "description": "RAG-powered search across internal documentation and policies",
+          "effort": "medium",
+          "impact": "medium",
+          "prerequisites": ["Document corpus", "Vector database", "Embedding pipeline"]
+        },
+        {
+          "id": "document_processing",
+          "label": "Document Processing Automation",
+          "description": "Intelligent extraction from forms, contracts, and applications",
+          "effort": "medium",
+          "impact": "high",
+          "prerequisites": ["OCR pipeline", "Document classification model"]
+        }
+      ],
+      "investmentRange": { "min": 500000, "max": 1200000 },
+      "teamSize": { "min": 5, "max": 12 },
+      "keyMilestones": [
+        "AI governance framework approved",
+        "First internal copilot deployed",
+        "Model risk management process established",
+        "AI training program launched"
+      ]
+    },
+    {
+      "id": "decision_ai",
+      "phase": 2,
+      "label": "Decision Intelligence",
+      "subtitle": "AI-Augmented Business Decisions",
+      "description": "Extend AI into decision-support systems that augment human judgment in risk, lending, and operations.",
+      "durationMonths": { "min": 6, "max": 12 },
+      "maturityThreshold": 55,
+      "capabilities": [
+        {
+          "id": "fraud_detection",
+          "label": "Fraud Detection Copilots",
+          "description": "Real-time transaction fraud scoring with explainable AI",
+          "effort": "high",
+          "impact": "high",
+          "prerequisites": ["Transaction data pipeline", "Model explainability layer", "Real-time scoring infrastructure"]
+        },
+        {
+          "id": "underwriting_support",
+          "label": "Underwriting Support",
+          "description": "AI-assisted credit underwriting with risk factor analysis",
+          "effort": "high",
+          "impact": "high",
+          "prerequisites": ["Credit bureau data integration", "Fair lending compliance", "Model validation framework"]
+        },
+        {
+          "id": "transaction_intelligence",
+          "label": "Transaction Intelligence",
+          "description": "Pattern recognition and anomaly detection across transaction flows",
+          "effort": "medium",
+          "impact": "high",
+          "prerequisites": ["Transaction data lake", "Real-time streaming pipeline"]
+        },
+        {
+          "id": "aml_screening",
+          "label": "AML/KYC Enhancement",
+          "description": "AI-enhanced anti-money laundering screening and customer verification",
+          "effort": "high",
+          "impact": "high",
+          "prerequisites": ["Watchlist data feeds", "Identity verification pipeline", "Regulatory approval"]
+        },
+        {
+          "id": "market_analysis",
+          "label": "Market Intelligence",
+          "description": "AI-driven market analysis and investment research synthesis",
+          "effort": "medium",
+          "impact": "medium",
+          "prerequisites": ["Market data feeds", "Research document corpus"]
+        }
+      ],
+      "investmentRange": { "min": 1500000, "max": 4000000 },
+      "teamSize": { "min": 15, "max": 35 },
+      "keyMilestones": [
+        "First AI-augmented decision in production",
+        "Model monitoring dashboard live",
+        "Regulatory approval for AI-assisted decisions",
+        "Fairness audit completed"
+      ]
+    },
+    {
+      "id": "customer_ai",
+      "phase": 3,
+      "label": "Customer-Facing AI",
+      "subtitle": "AI-Powered Customer Experience",
+      "description": "Deploy AI directly in customer-facing products, delivering personalized and intelligent banking experiences.",
+      "durationMonths": { "min": 9, "max": 18 },
+      "maturityThreshold": 75,
+      "capabilities": [
+        {
+          "id": "banking_assistant",
+          "label": "AI Banking Assistants",
+          "description": "Conversational AI for customer service, account inquiries, and product guidance",
+          "effort": "high",
+          "impact": "high",
+          "prerequisites": ["Customer data platform", "Conversation guardrails", "Multi-channel integration"]
+        },
+        {
+          "id": "financial_advice",
+          "label": "AI Financial Advisors",
+          "description": "Personalized financial planning and investment recommendation engines",
+          "effort": "high",
+          "impact": "high",
+          "prerequisites": ["Customer profile data", "Suitability compliance", "Risk profiling models"]
+        },
+        {
+          "id": "dispute_resolution",
+          "label": "AI Dispute Resolution",
+          "description": "Automated investigation and resolution of transaction disputes",
+          "effort": "medium",
+          "impact": "medium",
+          "prerequisites": ["Dispute case history", "Document extraction pipeline", "Workflow automation"]
+        },
+        {
+          "id": "personalized_products",
+          "label": "Personalized Product Recommendations",
+          "description": "Context-aware product suggestions based on financial behavior and life events",
+          "effort": "medium",
+          "impact": "high",
+          "prerequisites": ["Customer analytics platform", "Propensity models", "Marketing automation"]
+        },
+        {
+          "id": "voice_banking",
+          "label": "Voice Banking Intelligence",
+          "description": "Natural language voice interfaces for banking transactions and inquiries",
+          "effort": "high",
+          "impact": "medium",
+          "prerequisites": ["Speech-to-text pipeline", "Voice biometric authentication", "Transaction authorization"]
+        }
+      ],
+      "investmentRange": { "min": 2500000, "max": 6000000 },
+      "teamSize": { "min": 25, "max": 60 },
+      "keyMilestones": [
+        "First customer-facing AI feature launched",
+        "Customer satisfaction score improvement measured",
+        "AI-driven revenue attribution established",
+        "Full regulatory compliance audit passed"
+      ]
+    }
+  ],
+  "crossCuttingCapabilities": [
+    {
+      "id": "ai_governance",
+      "label": "AI Governance Platform",
+      "description": "Centralized platform for model registry, approval workflows, and compliance documentation",
+      "phase": "all"
+    },
+    {
+      "id": "feature_store",
+      "label": "Enterprise Feature Store",
+      "description": "Shared feature engineering platform to reduce duplicate effort and ensure consistency",
+      "phase": "phase2+"
+    },
+    {
+      "id": "evaluation_framework",
+      "label": "AI Evaluation Framework",
+      "description": "Standardized evaluation harness for model quality, safety, and fairness testing",
+      "phase": "all"
+    }
+  ]
+}
