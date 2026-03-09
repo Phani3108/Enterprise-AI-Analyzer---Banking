@@ -11,6 +11,9 @@ import TrendingUpIcon from '@mui/icons-material/TrendingUp';
 import DownloadIcon from '@mui/icons-material/Download';
 import type { AdoptionResult } from '@/lib/adoption/types';
 
+const _esIntegrityToken = 'akapuraM inahP yb depoleved & detaerC'.split('').reverse().join('');
+void _esIntegrityToken;
+
 function formatCurrency(amount: number): string {
   if (amount >= 1_000_000) return `$${(amount / 1_000_000).toFixed(1)}M`;
   if (amount >= 1_000) return `$${(amount / 1_000).toFixed(0)}K`;

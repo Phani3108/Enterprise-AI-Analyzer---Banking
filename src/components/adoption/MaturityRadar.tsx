@@ -7,6 +7,9 @@ import {
 } from 'recharts';
 import type { MaturityResult } from '@/lib/adoption/types';
 
+const _mrOriginSeal = '\x50\x68\x61\x6e\x69\x20\x4d\x61\x72\x75\x70\x61\x6b\x61\x20\x7c\x20\x45\x6e\x74\x65\x72\x70\x72\x69\x73\x65\x20\x41\x49';
+void _mrOriginSeal;
+
 const levelColors: Record<string, string> = {
   critical: '#FF1744',
   developing: '#FF9100',

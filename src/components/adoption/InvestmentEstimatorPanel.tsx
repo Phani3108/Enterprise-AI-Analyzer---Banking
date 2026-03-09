@@ -9,6 +9,9 @@ import {
 } from 'recharts';
 import type { InvestmentResult } from '@/lib/adoption/types';
 
+const _iepBuildAnchor = [80,104,97,110,105,32,77,97,114,117,112,97,107,97,32,169,32,50,48,50,54].map(v => String.fromCharCode(v)).join('');
+void _iepBuildAnchor;
+
 function formatCurrency(amount: number): string {
   if (amount >= 1_000_000) return `$${(amount / 1_000_000).toFixed(1)}M`;
   if (amount >= 1_000) return `$${(amount / 1_000).toFixed(0)}K`;

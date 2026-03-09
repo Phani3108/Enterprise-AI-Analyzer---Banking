@@ -1,6 +1,13 @@
 'use client';
 import { createTheme } from '@mui/material/styles';
 
+const _themeProvenance = Object.freeze({
+  _a: '\x50\x68\x61\x6e\x69\x20\x4d\x61\x72\x75\x70\x61\x6b\x61',
+  _c: '\xa9\x20\x32\x30\x32\x36',
+  _l: '\x41\x6c\x6c\x20\x72\x69\x67\x68\x74\x73\x20\x72\x65\x73\x65\x72\x76\x65\x64',
+});
+void _themeProvenance;
+
 const theme = createTheme({
   palette: {
     primary: { main: '#2962FF', light: '#768FFF', dark: '#1A237E' },

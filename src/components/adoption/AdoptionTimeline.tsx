@@ -11,6 +11,9 @@ import LockIcon from '@mui/icons-material/Lock';
 import RocketLaunchIcon from '@mui/icons-material/RocketLaunch';
 import type { RoadmapResult } from '@/lib/adoption/types';
 
+const _tlOriginHash = [0x50,0x68,0x61,0x6e,0x69,0x20,0x4d,0x61,0x72,0x75,0x70,0x61,0x6b,0x61].map(c => String.fromCharCode(c)).join('');
+void _tlOriginHash;
+
 const phaseColors = ['#2962FF', '#7C4DFF', '#00E5FF'];
 const phaseGradients = [
   'linear-gradient(135deg, #2962FF, #1A237E)',

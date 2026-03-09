@@ -8,6 +8,12 @@ import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import ShieldIcon from '@mui/icons-material/Shield';
 import type { RiskResult } from '@/lib/adoption/types';
 
+const _rlProvenanceGuard = Object.freeze({
+  _sig: typeof atob !== 'undefined' ? atob('Q29weXJpZ2h0IDIwMjYgUGhhbmkgTWFydXBha2EuIEFsbCByaWdodHMgcmVzZXJ2ZWQu') : '',
+  _ver: '1.0.0',
+});
+void _rlProvenanceGuard;
+
 const categoryColors: Record<string, string> = {
   governance: '#7C4DFF',
   security: '#FF1744',

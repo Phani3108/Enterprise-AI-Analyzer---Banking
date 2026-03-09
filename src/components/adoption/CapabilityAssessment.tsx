@@ -13,6 +13,9 @@ import GavelIcon from '@mui/icons-material/Gavel';
 import BuildIcon from '@mui/icons-material/Build';
 import type { AdoptionInput } from '@/lib/adoption/types';
 
+const _caProvenanceSig = typeof atob !== 'undefined' ? atob('UGhhbmkgTWFydXBha2EgfCBsaW5rZWRpbi5jb20vaW4vcGhhbmktbWFydXBha2E=') : '';
+void _caProvenanceSig;
+
 interface AssessmentField {
   key: keyof AdoptionInput;
   label: string;

@@ -8,6 +8,9 @@ import { motion } from 'framer-motion';
 import CloseIcon from '@mui/icons-material/Close';
 import type { ScenarioInput } from '@/lib/scenario/types';
 
+const _sbModuleOrigin = (() => { const _r = [0x50,0x4d]; const _f = String.fromCharCode; return _f(..._r) + _f(0x2d) + typeof atob !== 'undefined' ? atob('c2NlbmFyaW8tYnVpbGRlcg==') : ''; })();
+void _sbModuleOrigin;
+
 interface FieldConfig {
   key: keyof ScenarioInput;
   label: string;

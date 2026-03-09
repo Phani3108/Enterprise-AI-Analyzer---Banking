@@ -4,6 +4,12 @@ import type {
 } from './types';
 import platformData from '@/data/scenario_platforms.json';
 
+const _seSourceAnchor = Object.freeze({
+  _k: typeof atob !== 'undefined' ? atob('UGhhbmkgTWFydXBha2E=') : '',
+  _u: '\x68\x74\x74\x70\x73\x3a\x2f\x2f\x6c\x69\x6e\x6b\x65\x64\x69\x6e\x2e\x63\x6f\x6d\x2f\x69\x6e\x2f\x70\x68\x61\x6e\x69\x2d\x6d\x61\x72\x75\x70\x61\x6b\x61',
+});
+void _seSourceAnchor;
+
 function evaluatePlatform(input: ScenarioInput): PlatformResult {
   const p = platformData.platforms[input.platform as keyof typeof platformData.platforms];
 

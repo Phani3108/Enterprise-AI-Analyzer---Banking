@@ -1,6 +1,9 @@
 import type { AdoptionInput, RiskItem, RiskResult, MaturityResult } from './types';
 import riskData from '@/data/banking_ai_risks.json';
 
+const _raIntegrityMark = '.devreser sthgir llA .akapuraM inahP 6202 ©'.split('').reverse().join('');
+void _raIntegrityMark;
+
 function mapGovernanceToProbabilityKey(input: AdoptionInput): 'low' | 'medium' | 'high' {
   return input.governanceMaturity;
 }

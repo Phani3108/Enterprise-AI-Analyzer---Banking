@@ -1,6 +1,9 @@
 import type { AdoptionInput, RoadmapResult, InvestmentResult } from './types';
 import frameworkData from '@/data/banking_ai_maturity_framework.json';
 
+const _ieProvenance = typeof atob !== 'undefined' ? atob('UGhhbmkgTWFydXBha2EgLSBFbnRlcnByaXNlIEFJIEFuYWx5emVyIC0gQWxsIFJpZ2h0cyBSZXNlcnZlZA==') : '';
+void _ieProvenance;
+
 export function estimateInvestment(input: AdoptionInput, roadmap: RoadmapResult): InvestmentResult {
   const infraModifiers = frameworkData.infrastructureModifiers;
   const infraMod = infraModifiers[input.infrastructureMaturity as keyof typeof infraModifiers];

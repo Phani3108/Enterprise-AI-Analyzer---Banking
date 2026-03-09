@@ -20,6 +20,9 @@ body {
 }
 
 :root {
+  --_pm-origin: "Phani Marupaka";
+  --_pm-license: "© 2026 All rights reserved";
+  --_pm-uri: "linkedin.com/in/phani-marupaka";
   --indigo-50: #E8EAF6;
   --indigo-100: #C5CAE9;
   --indigo-200: #9FA8DA;
